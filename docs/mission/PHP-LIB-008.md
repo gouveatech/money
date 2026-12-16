@@ -1,6 +1,6 @@
 # PHP-LIB-008 — GouveaTech Money
 
-**Status: parcial.** O código, CI, tag e GitHub Release foram publicados. A missão não está concluída: o pacote ainda precisa ser cadastrado no Packagist, sua sincronização GitHub/Packagist precisa ser configurada e a instalação real em um consumidor independente precisa passar.
+**Status: concluída.** O pacote `gouveatech/money` foi publicado no Packagist, sua sincronização automática está ativa e a instalação em consumidor independente passou. A homologação final não encontrou defeitos.
 
 Data do registro: 16/12/2026
 Agente: Capivara (Codex)
@@ -22,6 +22,8 @@ Repositório: <https://github.com/gouveatech/money>
 - Commit de código: `c8a08624bcd732204d12dc184dcdcf21e4b9fc47`, autoria e committer `Angelo Gouvea <256850759+angelogouvea-lab@users.noreply.github.com>`.
 - Tag imutável publicada: `v0.1.0`.
 - GitHub Release: <https://github.com/gouveatech/money/releases/tag/v0.1.0>.
+- Página Packagist: <https://packagist.org/packages/gouveatech/money>; versão publicada e resolvida: `v0.1.0`, com atualização automática habilitada.
+- A integração GitHub → Packagist está ativa no webhook `web`, endpoint `/api/github`, eventos `push` e `repository_advisory`, TLS verificado. O segredo não foi lido nem exposto.
 
 ## Verificações concluídas
 
@@ -32,20 +34,13 @@ Repositório: <https://github.com/gouveatech/money>
 - GouveaTech Code Audit de conteúdo: 36 arquivos, 0 achados.
 - Auditoria de autoria: 1 commit verificado em `HEAD`, 0 achados. A faixa `origin/main..HEAD` retornou 0 commits porque, após o push, `main` e `HEAD` apontavam para o mesmo commit.
 - CI do GitHub passou nos 11 jobs (10 combinações Linux/Windows e PHP 8.1–8.5, mais Code Audit) tanto no push para `main` quanto no push da tag. Execuções: <https://github.com/gouveatech/money/actions/runs/49871305995> e <https://github.com/gouveatech/money/actions/runs/49871812291>.
+- Consumidor independente criado em `C:\Users\User\AppData\Local\Temp\gouveatech-money-consumer-PHP-LIB-008-FINAL`, fora do repositório, sem repositório Composer `path`. `composer require gouveatech/money --no-interaction --prefer-dist` resolveu e instalou `v0.1.0` do dist Packagist; o lock confirma o repositório GitHub `gouveatech/money`, ref `c8a08624bcd732204d12dc184dcdcf21e4b9fc47`, e nenhum pacote adicional de runtime nem pacote de desenvolvimento.
+- O autoload PSR-4 `GouveaTech\\Money\\` apontou para o pacote instalado em `vendor/gouveatech/money/src/`. O manifesto publicado exige somente PHP `^8.1`; portanto, não há dependências de runtime além da plataforma PHP.
+- Homologação executável no consumidor: 60 verificações aprovadas, cobrindo carregamento/autoload, criação e moedas, precisão, aritmética, comparação, arredondamentos, quantização, percentuais, rateios, formatação, JSON, validações de entradas inválidas e ausência de repositório local. `php -l` também passou; Composer não reportou advisories.
 
-## Bloqueio e próxima etapa
+## Encerramento PHP-LIB-008
 
-O endpoint público do Packagist respondeu HTTP 404 para `gouveatech/money`; o pacote não estava cadastrado. A autenticação atual do Composer e as variáveis de ambiente consultadas não forneceram usuário/token do Packagist. O cadastro pela API oficial requer o token principal da conta Packagist. Por isso ainda não foi possível registrar o pacote.
-
-As bibliotecas `mailer`, `validator` e `minify` usam o mesmo padrão observado de sincronização: webhook GitHub `web` para `https://packagist.org/api/github`, conteúdo JSON, eventos `push` e `repository_advisory`, TLS verificado e segredo configurado. O segredo não foi lido, copiado nem exposto. A integração de `money` não foi criada porque depende do segredo/token autorizado pelo Packagist. A documentação oficial descreve o cadastro e o acesso GitHub usado para configurar os hooks: <https://packagist.org/apidoc> e <https://packagist.org/about?type=application>.
-
-Após a autorização de publicação no Packagist, concluir em sequência:
-
-1. Cadastrar `https://github.com/gouveatech/money` como `gouveatech/money` no Packagist.
-2. Configurar e verificar a sincronização GitHub/Packagist pelo mecanismo da conta autorizada, reproduzindo o padrão acima sem reutilizar segredos de outros repositórios.
-3. Criar um consumidor Composer independente fora deste repositório e executar `composer require gouveatech/money` sem repositório `path`.
-4. Confirmar que o Composer resolve `v0.1.0`, instala sem dependências de runtime, gera o autoload e executa criação, aritmética, arredondamento, percentuais, rateio e serialização.
-5. Registrar as evidências e encerrar a missão somente depois do round-trip real pelo Packagist.
+A resolução e a instalação foram feitas pelo Packagist em um consumidor Composer limpo e independente, sem instalação local via `path`. O pacote `v0.1.0`, origem, autoload, superfície pública e ausência de dependências de runtime foram confirmados. As 60 verificações passaram e nenhum defeito foi encontrado; não houve correção de código necessária. A tag e o GitHub Release existentes foram preservados.
 
 ## Limites conhecidos
 
