@@ -1,0 +1,48 @@
+{
+    "name": "gouveatech/money",
+    "description": "A lightweight, precise and framework-agnostic PHP money library for immutable monetary values, currency-aware arithmetic, exact decimal calculations, configurable rounding, percentage operations and fair allocation. Designed to avoid floating-point errors with zero runtime package dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["money", "currency", "decimal", "exact-arithmetic", "rounding", "allocation", "php"],
+    "homepage": "https://github.com/gouveatech/money",
+    "authors": [
+        {
+            "name": "Angelo Gouvêa",
+            "homepage": "https://github.com/gouveatech"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gouveatech/money/issues",
+        "source": "https://github.com/gouveatech/money",
+        "security": "https://github.com/gouveatech/money/security/policy"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5 || ^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GouveaTech\\Money\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GouveaTech\\Money\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.1.0"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:unit": "phpunit --testsuite unit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "lint": "php tests/lint.php"
+    }
+}
