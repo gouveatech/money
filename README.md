@@ -1,7 +1,7 @@
 # GouveaTech Money
 
 [![CI](https://github.com/gouveatech/money/actions/workflows/ci.yml/badge.svg)](https://github.com/gouveatech/money/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: source-available draft](https://img.shields.io/badge/license-source--available%20draft-orange.svg)](LICENSE)
 
 A lightweight, precise and framework-agnostic PHP library for immutable monetary values, currency-aware arithmetic, exact decimal calculations, configurable rounding, percentages and fair allocation. It has zero runtime package dependencies and does not require BCMath, GMP or intl.
 
@@ -254,4 +254,4 @@ This package is a value and arithmetic library. It is not a complete accounting,
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This branch contains an unapproved source-available licensing proof of concept. The published `v0.1.0` tag remains under its original MIT terms. Under this draft, use, modification, free redistribution, commercial integration and paid SaaS products with substantial independent functionality would be permitted; selling or hosting the library itself, or a substantially equivalent renamed or mechanically modified package, would be restricted. Original notices and accurate authorship would have to remain. This is not an OSI-approved open-source license. See [LICENSE](LICENSE) for the draft terms.

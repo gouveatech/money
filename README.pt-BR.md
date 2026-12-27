@@ -249,4 +249,4 @@ O pacote é uma biblioteca de valores e aritmética. Não é um sistema contábi
 
 ## Licença
 
-MIT. Consulte [LICENSE](LICENSE).
+Esta branch contém uma prova de conceito de licença source-available ainda não aprovada. A tag publicada `v0.1.0` permanece sob os termos MIT originais. Pela minuta, seriam permitidos uso, modificação, redistribuição gratuita, integração comercial e SaaS pago com funcionalidade independente substancial; ficaria restrita a venda ou hospedagem da própria biblioteca, ou de pacote renomeado ou alterado mecanicamente que fosse essencialmente equivalente. Os avisos originais e a atribuição correta precisariam ser preservados. A licença não seria aprovada pela OSI como open source. Consulte [LICENSE](LICENSE) para os termos em análise.
