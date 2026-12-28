@@ -2,6 +2,11 @@
 
 Notable changes to GouveaTech Money are recorded here.
 
+## 0.2.0 - 2026-12-27
+
+- Adopt the GouveaTech source-available license terms for this version. The published v0.1.0 release remains under MIT.
+- Keep the PHP API and runtime package requirements unchanged.
+
 ## 0.1.0 - 2026-12-16
 
 - Add immutable money and currency value objects using decimal-string integer arithmetic.

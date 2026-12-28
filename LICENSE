@@ -1,9 +1,8 @@
-GOUVEATECH MONEY — MIT + COMMONS CLAUSE + COMMERCIAL INTEGRATION AND ATTRIBUTION ADDENDUM
-PROOF OF CONCEPT DRAFT — NOT APPROVED FOR RELEASE
+GOUVEATECH MONEY — SOURCE-AVAILABLE LICENSE
+MIT + COMMONS CLAUSE 1.0 + GOUVEATECH ADDENDUM 1.0
 
-This draft is confined to the local branch
-legal/GT-LEGAL-001-mit-commons-clause-poc. It does not change the published
-v0.1.0 release or the permissions granted for that release.
+This license text applies to gouveatech/money version 0.2.0. The published
+v0.1.0 release remains under the MIT terms distributed with that release.
 
 MIT License
 
@@ -48,35 +47,41 @@ Software: gouveatech/money
 License: MIT License
 Licensor: Angelo Gouvêa
 
-GouveaTech Commercial Integration and Attribution Addendum — draft
+GouveaTech Commercial Integration and Attribution Addendum 1.0
 
-1. Notwithstanding the restriction on Sell above, the Licensor expressly
-   permits you to use, modify, reproduce, distribute and integrate the
-   Software in a product or service that has substantial functionality
+1. The permissions granted by the MIT License remain in force, including the
+   rights to use, study, copy, modify, merge, publish and distribute the
+   Software without a license fee, subject to the conditions stated here.
+
+2. Notwithstanding the Commons Clause restriction on Sell, the Licensor
+   expressly permits you to use, modify, reproduce, distribute and integrate
+   the Software in a product or service that has substantial functionality
    independent of the Software (an "Integrated Product"). You may sell,
    license, host or provide an Integrated Product as software-as-a-service,
    and may charge for integration, hosting, support and consulting related to
    that Integrated Product. This permission applies even when the Software
-   contributes substantially to the Integrated Product's value.
+   contributes substantially to the Integrated Product's value. To the extent
+   of a conflict, this permission controls only for an Integrated Product;
+   the restriction on selling the Software itself or a substantially
+   equivalent derivative remains in force.
 
-2. A product or service is not an Integrated Product merely because it changes
+3. A product or service is not an Integrated Product merely because it changes
    the Software's name, branding, package or function names, adds packaging,
    configuration or superficial edits, or places a thin wrapper around the
    Software. Selling, licensing or hosting the Software itself, or a
    substantially equivalent derivative whose principal functionality remains
    the Software, remains restricted by the Commons Clause above.
 
-3. You must retain the original copyright, license and attribution notices in
+4. You must retain the original copyright, license and attribution notices in
    every copy or substantial portion of the Software. You may identify and
    claim authorship of your own modifications, but you must not state or imply
    that you authored or own unmodified portions of the Software, or that a
    modified distribution is an official GouveaTech release without written
    authorization.
 
-4. This draft grants no right to use GouveaTech or GouveaTech Money trademarks,
+5. This license grants no right to use GouveaTech or GouveaTech Money trademarks,
    logos or other brand assets, except to identify the origin of the Software
    accurately in the required notices.
 
-This addendum is custom wording for evaluation. It has not been approved as
-legally sufficient, and its interaction with the MIT text and Commons Clause
-requires qualified legal review before any public use.
+The combined terms are source-available and are not an Open Source license
+approved by the Open Source Initiative.
