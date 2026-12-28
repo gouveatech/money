@@ -14,7 +14,7 @@ A lightweight, precise and framework-agnostic PHP library for immutable monetary
 - Explicit rounding, exact percentage calculations, deterministic equal and weighted allocation.
 - Canonical decimal, JSON and array representations; deterministic `pt_BR` and `en_US` formatting.
 
-> **Status:** 0.1.x is an initial release line. Public APIs may change before 1.0.
+> **Status:** This package remains in the 0.x release line. Public APIs may change before 1.0.
 
 ## Installation
 
@@ -254,4 +254,4 @@ This package is a value and arithmetic library. It is not a complete accounting,
 
 ## License
 
-Version `0.2.0` is source-available under the MIT License, Commons Clause 1.0 and GouveaTech Commercial Integration and Attribution Addendum 1.0. It permits free use, study, modification, redistribution and integration into commercial software and paid SaaS products with substantial independent functionality, including where Money contributes substantially to product value. Selling or hosting Money itself, or a substantially equivalent renamed or mechanically modified package, remains restricted. Preserve original notices and identify authorship accurately. The published `v0.1.0` release remains under its original MIT terms. This is not an OSI-approved Open Source license. See [LICENSE](LICENSE).
+Version `0.2.1` continues the source-available terms introduced in `0.2.0` under the MIT License, Commons Clause 1.0 and GouveaTech Commercial Integration and Attribution Addendum 1.0. It permits free use, study, modification, redistribution and integration into commercial software and paid SaaS products with substantial independent functionality, including where Money contributes substantially to product value. Selling or hosting Money itself, or a substantially equivalent renamed or mechanically modified package, remains restricted. Preserve original notices and identify authorship accurately. The published `v0.1.0` release remains under its original MIT terms. This is not an OSI-approved Open Source license. See [LICENSE](LICENSE).

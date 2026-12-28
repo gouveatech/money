@@ -11,7 +11,7 @@ Uma biblioteca PHP leve, precisa e independente de frameworks para valores monet
 - Arredondamento explícito, percentuais exatos e rateios igualitários ou ponderados determinísticos.
 - Representações decimais e JSON canônicas; formatação previsível para `pt_BR` e `en_US`.
 
-> **Status:** a linha 0.1.x é uma versão inicial. A API pública pode mudar antes da versão 1.0.
+> **Status:** a biblioteca permanece na linha 0.x. A API pública pode mudar antes da versão 1.0.
 
 ## Instalação
 
@@ -249,4 +249,4 @@ O pacote é uma biblioteca de valores e aritmética. Não é um sistema contábi
 
 ## Licença
 
-O release `0.2.0` é source-available sob a licença MIT, a Commons Clause 1.0 e o adendo GouveaTech de integração comercial e atribuição 1.0. Permite uso, estudo, modificação, redistribuição gratuita e integração em software comercial e SaaS pago com funcionalidade independente substancial, inclusive quando Money contribui substancialmente para o valor do produto. Continua restrita a venda ou hospedagem da própria Money ou de pacote renomeado ou alterado superficialmente que seja essencialmente equivalente. Preserve os avisos originais e identifique corretamente a autoria. O release publicado `v0.1.0` continua sob os termos MIT originais. Esta não é uma licença Open Source aprovada pela OSI. Consulte [LICENSE](LICENSE).
+O release `0.2.1` mantém os termos source-available introduzidos em `0.2.0`: licença MIT, Commons Clause 1.0 e adendo GouveaTech de integração comercial e atribuição 1.0. Permite uso, estudo, modificação, redistribuição gratuita e integração em software comercial e SaaS pago com funcionalidade independente substancial, inclusive quando Money contribui substancialmente para o valor do produto. Continua restrita a venda ou hospedagem da própria Money ou de pacote renomeado ou alterado superficialmente que seja essencialmente equivalente. Preserve os avisos originais e identifique corretamente a autoria. O release publicado `v0.1.0` continua sob os termos MIT originais. Esta não é uma licença Open Source aprovada pela OSI. Consulte [LICENSE](LICENSE).

@@ -1,7 +1,11 @@
 <?php
 declare(strict_types=1);
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+$autoload = dirname(__DIR__) . '/vendor/autoload.php';
+if (!is_file($autoload)) {
+    $autoload = dirname(__DIR__, 3) . '/autoload.php';
+}
+require $autoload;
 
 use GouveaTech\Money\Money;
 use GouveaTech\Money\RoundingMode;

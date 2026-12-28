@@ -2,6 +2,10 @@
 
 Notable changes to GouveaTech Money are recorded here.
 
+## 0.2.1 - 2026-12-28
+
+- Fix the distributed examples to load the consumer project's Composer autoloader after installation. The public API, runtime requirements and source-available terms are unchanged.
+
 ## 0.2.0 - 2026-12-27
 
 - Adopt the GouveaTech source-available license terms for this version. The published v0.1.0 release remains under MIT.
