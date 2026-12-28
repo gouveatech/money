@@ -46,7 +46,7 @@ final class InstalledExamplesTest extends TestCase
 
     private function runExample(string $example, string $workingDirectory): string
     {
-        $command = [PHP_BINARY, '-d', 'sys_temp_dir=' . $workingDirectory, $example];
+        $command = [PHP_BINARY, $example];
         $process = proc_open($command, [0 => ['pipe', 'r'], 1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes, $workingDirectory);
         if (!is_resource($process)) {
             throw new RuntimeException('Unable to launch an installed example process.');
