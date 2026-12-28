@@ -2,7 +2,7 @@
     "name": "gouveatech/money",
     "description": "A lightweight, precise and framework-agnostic PHP money library for immutable monetary values, currency-aware arithmetic, exact decimal calculations, configurable rounding, percentage operations and fair allocation. Designed to avoid floating-point errors with zero runtime package dependencies.",
     "type": "library",
-    "license": "MIT",
+    "license": "(MIT AND LicenseRef-GouveaTech-Source-Available-1.0)",
     "keywords": ["money", "currency", "decimal", "exact-arithmetic", "rounding", "allocation", "php"],
     "homepage": "https://github.com/gouveatech/money",
     "authors": [
